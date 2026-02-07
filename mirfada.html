@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mirfəda Məmmədov | Admin</title>
+    <style>
+        /* Modern CSS Reset və Dəyişənlər */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: radial-gradient(circle at top right, #1e1e2f, #0f0f1a);
+            color: white;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Naviqasiya */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(15, 15, 26, 0.8);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            color: #ff4d4d;
+        }
+
+        /* Hero Section (Giriş) */
+        section {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 100px 20px;
+        }
+
+        .hero-content {
+            text-align: center;
+            animation: fadeIn 1.5s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .hero-content h1 {
+            font-size: clamp(3rem, 8vw, 5rem);
+            margin-bottom: 10px;
+            background: linear-gradient(to right, #ffffff, #ff4d4d);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .status-tag {
+            background: rgba(255, 77, 77, 0.2);
+            color: #ff4d4d;
+            padding: 5px 20px;
+            border-radius: 50px;
+            font-weight: bold;
+            border: 1px solid #ff4d4d;
+            margin-bottom: 20px;
+            display: inline-block;
+        }
+
+        /* Modern Kartlar (Məlumat Bölməsi) */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 40px;
+            border-radius: 30px;
+            width: 100%;
+            max-width: 800px;
+            margin-top: 50px;
+        }
+
+        .grid-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            text-align: left;
+        }
+
+        .info-box {
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 20px;
+            transition: 0.3s;
+        }
+
+        .info-box:hover {
+            background: rgba(255, 77, 77, 0.1);
+            transform: scale(1.05);
+        }
+
+        .info-box h3 {
+            color: #ff4d4d;
+            font-size: 14px;
+            text-transform: uppercase;
+            margin-bottom: 5px;
+        }
+
+        .info-box p {
+            font-size: 20px;
+            font-weight: 500;
+        }
+
+        /* Düymə */
+        .btn {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 15px 40px;
+            background: #ff4d4d;
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            transition: 0.4s;
+            box-shadow: 0 10px 20px rgba(255, 77, 77, 0.3);
+        }
+
+        .btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(255, 77, 77, 0.5);
+        }
+
+        /* Footer */
+        footer {
+            padding: 50px;
+            text-align: center;
+            font-size: 14px;
+            color: #666;
+        }
+
+        /* Scroll göstəricisi */
+        .scroll-down {
+            margin-top: 50px;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% {transform: translateY(0);}
+            40% {transform: translateY(-10px);}
+            60% {transform: translateY(-5px);}
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">DRAGON BITE</div>
+        <div>Mirfəda M.</div>
+    </nav>
+
+    <section id="home">
+        <div class="hero-content">
+            <div class="status-tag">BAŞ ADMIN</div>
+            <h1>Mirfəda Məmmədov</h1>
+            <p style="font-size: 1.5rem; color: #bbb;">Sıfırdan hər şeyi yaradan mütəxəssis.</p>
+            <div class="scroll-down">▼ Aşağı sürüşdür</div>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="glass-card">
+            <h2 style="margin-bottom: 30px; text-align: center;">Haqqında Məlumat</h2>
+            <div class="grid-info">
+                <div class="info-box">
+                    <h3>Yaş</h3>
+                    <p>38 Yaşında</p>
+                </div>
+                <div class="info-box">
+                    <h3>Təhsil</h3>
+                    <p>Orta Təhsil</p>
+                </div>
+                <div class="info-box">
+                    <h3>Bölgə</h3>
+                    <p>Astara, Azərbaycan</p>
+                </div>
+                <div class="info-box">
+                    <h3>Sahə</h3>
+                    <p>3D Engine & Web</p>
+                </div>
+            </div>
+            <div style="text-align: center;">
+                <a href="mailto:admin@example.com" class="btn">Əlaqə Saxla</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Dragon Bite Engine | Bütün hüquqlar qorunur.</p>
+    </footer>
+
+</body>
+</html>
